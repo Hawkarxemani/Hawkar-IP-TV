@@ -4,7 +4,7 @@ https://live.rudaw.net/hls/rudaw-tv/master.m3u8
 #EXTINF:0 CUID="8517" tvg-name="Channel 8 HD" tvg-logo="https://i.postimg.cc/Gd1prmrY/c8.png" group-title="KURDISTAN",Channel 8 HD
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:0 CUID="8511" tvg-name="NRT HD" tvg-logo="https://i.postimg.cc/yVVqtpnh/NRT.png" group-title="KURDISTAN",NRT HD
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=638752&extension=ts
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588449&extension=ts
 #EXTINF:0 CUID="8516" tvg-name="K24 FHD" tvg-logo="https://i.postimg.cc/HnMqM0BM/Pics-Art-25-08-01-14-37-22-115.png" group-title="KURDISTAN",K24 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=638743&extension=ts
 #EXTINF:0 CUID="8519" tvg-name="KURDSAT NEWS" tvg-logo="https://i.postimg.cc/Qs6v4tt4/kurdstan.png" group-title="KURDISTAN",KURDSAT NEWS
@@ -15,227 +15,135 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:14:E9:ED&stream=802182&extensio
 http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
 #EXTINF:0 CUID="8518" tvg-name="KURDSAT" tvg-logo="https://i.postimg.cc/wgWn2wWv/kurdsat-1.png" group-title="KURDISTAN",KURDSAT
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:0 CUID="8552" tvg-name="SPEDA" tvg-logo="https://i.postimg.cc/9mK37pfk/SP.png" group-title="KURDISTAN",SPEDA
-http://iptvtree.net:8080/osec/c5176e377c82/18798
-#EXTINF:0 CUID="8512" tvg-name="NRT 2" tvg-logo="https://i.postimg.cc/JRwv9XjG/nrt2-2.png" group-title="KURDISTAN",NRT 2
-https://ca-rt.onetv.app/NRT2/index-0.m3u8?token=onetv202
-#EXTINF:0 CUID="8568" tvg-name="Kirkuk TV" tvg-logo="https://i.postimg.cc/CYWrW24y/krd.png" group-title="KURDISTAN",Kirkuk TV
-https://live.kirkuklive.live/hls/stream/index.m3u8
-#EXTINF:0 CUID="8622" tvg-name="WAAR TV" tvg-logo="https://i.postimg.cc/jKbDVzn1/WAAR.png" group-title="KURDISTAN",WAAR TV
-https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_240p/chunks.m3u8
-#EXTINF:0 CUID="8634" tvg-name="KURDMAX SHOW" tvg-logo="https://i.postimg.cc/D2B7DRC6/SHOW.png" group-title="KURDISTAN",KURDMAX SHOW
-https://streamlock.net/liveTrans/SHOW1/chunklist.m3u8
-#EXTINF:0 CUID="8635" tvg-name="KURDMAX" tvg-logo="https://i.postimg.cc/zz8cPrbM/kurdmax.png" group-title="KURDISTAN",KURDMAX
-https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/chunklist_w1650756524.m3u8
-#EXTINF:0 CUID="8643" tvg-name="RONAHI" tvg-logo="https://i.postimg.cc/dvgpmBWD/ronahi.png" group-title="KURDISTAN",RONAHI
-https://ronahi-tv.akamaized.net/hls/stream_0.m3u8
-#EXTINF:0 CUID="8643" tvg-name="Payam ᴴᴰ" tvg-logo="https://www.google.com/imgres?q=payam%20tv&imgurl=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D1992301430844685&imgrefurl=https%3A%2F%2Fwww.facebook.com%2Fpayamtv%2Fphotos%2Fa.121857531222427%2F1992301430844685%2F%3Ftype%3D3&docid=8931bvMw-_MPcM&tbnid=ygmgLrLhdFWtkM&vet=12ahUKEwiZnrrBuauTAxWjKvsDHfqDPYQQnPAOegQIHRAB..i&w=960&h=960&hcb=2&ved=2ahUKEwiZnrrBuauTAxWjKvsDHfqDPYQQnPAOegQIHRAB" group-title="KURDISTAN",Payam ᴴᴰ
-https://media2.streambrothers.com:1936/8218/8218/HawezHD.m3u8
-#EXTINF:0 CUID="8514" tvg-name="NRT 3" tvg-logo="https://i.postimg.cc/594N5G2W/NRT3.png" group-title="KURDISTAN",NRT 3
-http://blue4k.net:8880//884647623798/WaxzPSSzyY/287915
-#EXTINF:0 CUID="8514" tvg-name="NRT 4" tvg-logo="https://i.postimg.cc/594N5G2W/NRT4.png" group-title="KURDISTAN",NRT 4
-https://live20.bozztv.com/giatv/giatv-nrt4stream/nrt4stream/chunks.m3u8
-#EXTINF:0 CUID="8520" tvg-name="Soran Entertainment" tvg-logo="https://i.postimg.cc/Y9Tw96J5/Pics-Art-25-08-01-16-59-38-543.png" group-title="KURDISTAN",Soran Entertainment
-http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8
-#EXTINF:0 CUID="8523" tvg-name="KURDISTAN TV" tvg-logo="https://i.postimg.cc/Wjcg6dk3/KDTV.png" group-title="KURDISTAN",KURDISTAN TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/chunklist_w1790905875_b1700000_sleng_t64MTA4MHA=.m3u8
-#EXTINF:0 CUID="8524" tvg-name="KURDMAX سۆرانی" tvg-logo="https://i.postimg.cc/2zM3CTcM/KURDMAX.png" group-title="KURDISTAN",KURDMAX سۆرانی
-https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/chunklist_w1862836536.m3u8
-#EXTINF:0 CUID="8525" tvg-name="KURDMAX کرمانجی" tvg-logo="https://i.postimg.cc/2zM3CTcM/KURDMAX.png" group-title="KURDISTAN",KURDMAX کرمانجی
-https://6476e46b58f91.streamlock.net/liveTrans/KURDS2211/chunklist_w600589281.m3u8
-#EXTINF:0 CUID="8526" tvg-name="KURDMAX SHOW سۆرانی" tvg-logo="https://i.postimg.cc/vQTV2y7W/show.png" group-title="KURDISTAN",KURDMAX SHOW سۆرانی
-https://6476e46b58f91.streamlock.net/liveTrans/SHOWS123/playlist.m3u8
-#EXTINF:0 CUID="8527" tvg-name="KURDMAX SHOW کرمانجی" tvg-logo="https://i.postimg.cc/vQTV2y7W/show.png" group-title="KURDISTAN",KURDMAX SHOW کرمانجی
-https://6476e46b58f91.streamlock.net/liveTrans/SHOWB234/playlist.m3u8
-#EXTINF:0 CUID="8528" tvg-name="RAVAND-HD" tvg-logo="https://i.postimg.cc/Pq9pCfJk/4989-FD6-C-D31-F-45-F2-AF55-FCAB88896-B19.png" group-title="KURDISTAN",RAVAND-HD
-http://ravandtv.badinan.xyz:1935/live/RAVAND-HD/HawezHD.m3u8
-#EXTINF:0 CUID="8529" tvg-name="LIKE MOVIES HD" tvg-logo="https://i.postimg.cc/L4N2GGFG/Pics-Art-02-11-02-22-19.png" group-title="KURDISTAN",LIKE MOVIES HD
-http://blue4k.net:8880//884647623798/WaxzPSSzyY/567207
-#EXTINF:0 CUID="8530" tvg-name="NEW LINE 1" tvg-logo="https://i.postimg.cc/RChphrjs/new1.png" group-title="KURDISTAN",NEW LINE 1
-http://109.71.252.138/newline1/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8531" tvg-name="NEW LINE 2" tvg-logo="https://i.postimg.cc/pWq1PV15/new2.png" group-title="KURDISTAN",NEW LINE 2
-http://109.71.252.138/Newline2/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8530" tvg-name="Newline Movies" tvg-logo="https://i.postimg.cc/xfcFTVrs/MOVIE.png" group-title="KURDISTAN",Newline Movies
-http://109.71.252.138/newline1/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8531" tvg-name="Newline Drama" tvg-logo="https://i.postimg.cc/Jm475Wtd/newdrama.png" group-title="KURDISTAN",Newline Drama
-http://109.71.252.138//Newlinedrama/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8530" tvg-name="Newline Bollywood" tvg-logo="https://i.postimg.cc/tRTXqFLH/BOLLYWOOD.png" group-title="KURDISTAN",Newline Bollywood
-http://109.71.252.138/Newlineblodey/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8531" tvg-name="Newline Kids" tvg-logo="https://i.postimg.cc/pWq1PV15/new2.png" group-title="KURDISTAN",Newline Kids
-http://109.71.252.138/Newlinekids/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8532" tvg-name="ZED TV" tvg-logo="https://i.postimg.cc/bz5zzyXF/ZED.png" group-title="KURDISTAN",ZED TV
-http://109.71.252.138/Zed/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8533" tvg-name="ZED TV PLUS" tvg-logo="https://i.postimg.cc/9c7dVy3G/zedplus.png" group-title="KURDISTAN",ZED TV PLUS
-http://109.71.252.138/Zedpluss/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8533" tvg-name="ASTERA FAMILY" tvg-logo="https://i.postimg.cc/PfX5Y3J2/ASTERA.png" group-title="KURDISTAN",ASTERA FAMILY
-http://109.71.252.138/Asterafaey/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8534" tvg-name="Qalam" tvg-logo="QALAM TV" group-title="KURDISTAN",Qalam
-http://109.71.252.138/Qalamtv/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8534" tvg-name="Qalam Ayni" tvg-logo="https://i.postimg.cc/ZTJ7px4k/qalamain.png" group-title="KURDISTAN",Qalam Ayni
-http://109.71.252.138/qalamaney/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8534" tvg-name="Qalam geoghraphic" tvg-logo="https://i.postimg.cc/fzK88tW3/qalam.png" group-title="KURDISTAN",Qalam geoghraphic
-http://109.71.252.138/Qalamgracoey/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8534" tvg-name="Qalam kids" tvg-logo="QALAM TV" group-title="KURDISTAN",Qalam kids
-http://109.71.252.138/Qalamkids/index.m3u8?token=hnaKCXHetrygerteL5cys1
-#EXTINF:0 CUID="8534" tvg-name="shnatv" tvg-logo="https://i.postimg.cc/5xMj7y1t/shna.png" group-title="KURDISTAN",shnatv
-http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
-#EXTINF:0 CUID="8532" tvg-name="RENG TV" tvg-logo="https://i.postimg.cc/VfVzHhjT/reng.png" group-title="KURDISTAN",RENG TV
-http://blue4k.net:8880//884647623798/WaxzPSSzyY/567099
-#EXTINF:0 CUID="8532" tvg-name="RENG DOCUMENTARY" tvg-logo="https://i.postimg.cc/FhcvRkSL/rengdc.png" group-title="KURDISTAN", RENG DOCUMENTARY
-http://blue4k.net:8880//884647623798/WaxzPSSzyY/567233
-#EXTINF:0 CUID="8535" tvg-name="SHNA TV QURAN" tvg-logo="https://i.postimg.cc/Gc5XVBZ9/SHNAQ.png" group-title="KURDISTAN",SHNA TV QURAN
-http://rawshan.ddns.net:1935/live/rawshantv/playlist.m3u8
-#EXTINF:0 CUID="8536" tvg-name="ZAGROS TV" tvg-logo="https://i.postimg.cc/WpMq857p/Pics-Art-25-09-09-14-49-31-102.png" group-title="KURDISTAN",ZAGROS TV
-https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/chunklist_w469474030_b1700000_sleng_t64MTA4MHA=.m3u8
-#EXTINF:0 CUID="8537" tvg-name="KHAK TV" tvg-logo="https://i.postimg.cc/44C801bx/khak.png" group-title="KURDISTAN",KHAK TV
-http://bblserver.ddns.net:1935/stream/khakhd/hawezhd.m3u8
-#EXTINF:0 CUID="8538" tvg-name="DUHOK-TV" tvg-logo="https://i.postimg.cc/CYNdhrgr/DUHOK-1.png" group-title="KURDISTAN",DUHOK-TV
-http://duhok.badinan.xyz:1935/live/DuhokTV/chunklist_w1036962996.m3u8
-#EXTINF:0 CUID="8539" tvg-name="zaroktv" tvg-logo="https://i.postimg.cc/J8x0qQhq/ZARO.png" group-title="KURDISTAN",zaroktv
-https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
-#EXTINF:0 CUID="8539" tvg-name=" Bask Plus" tvg-logo="https://i.postimg.cc/6pgykLgw/photo-2026-02-23-11-25-56.jpg" group-title="KURDISTAN", Bask Plus
-http://baskhd2.ddns.net:1935/live/basktv/playlist.m3u8
-#EXTINF:0 CUID="8541" tvg-name="Sahar Kurdi" tvg-logo="https://i.postimg.cc/9XL22QVG/4bk1a355c172782htx-800-C450.jpg" group-title="KURDISTAN",Sahar Kurdi
-https://fn1-cdn.sepehrtv.org/securelive3/saharkurdsd/saharkurdsd.m3u8?s=EKz3sMXXhoIfleGOKKHKUw&t=1746899563
-#EXTINF:0 CUID="8542" tvg-name="ISHTAR TV" tvg-logo="https://i.postimg.cc/gzCxv2tk/ISHTAR.png" group-title="KURDISTAN",ISHTAR TV
-http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8
-#EXTINF:0 CUID="8543" tvg-name="KURDANA" tvg-logo="https://i.postimg.cc/wH3rzSLJ/kurdana.png" group-title="KURDISTAN",KURDANA
-http://avrstream.com:1935/live/Kurd7HD/Kurd7HD.m3u8
-#EXTINF:0 CUID="8544" tvg-name="Minara FM" tvg-logo="https://i.postimg.cc/y1r0XkCp/minara.png" group-title="KURDISTAN",Minara FM
-http://bblserver.ddns.net:1935/live/mihrabfm/playlist.m3u8
-#EXTINF:0 CUID="8545" tvg-name="BANGAWAZ ۞" tvg-logo="https://i.postimg.cc/HHw4Qmq7/bang.png" group-title="KURDISTAN",BANGAWAZ ۞
-http://baskhd.ddns.net:40/live/bangawaztv/playlist.m3u8
-#EXTINF:0 CUID="8547" tvg-name="graryantv" tvg-logo="https://i.postimg.cc/MKWx9X6z/36667bd9-3911-43aa-8048-1a8efd701216.png" group-title="KURDISTAN",graryantv
-https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u8
-#EXTINF:0 CUID="8548" tvg-name="KURD7" tvg-logo="https://i.postimg.cc/MKWx9X6z/36667bd9-3911-43aa-8048-1a8efd701216.png" group-title="KURDISTAN",KURD7
-https://ssh101stream.ssh101.com/akamaissh101/ssh101/graryanfm/chunks.m3u8
-#EXTINF:0 CUID="8549" tvg-name="WARR TV" tvg-logo="https://i.postimg.cc/jKbDVzn1/WAAR.png" group-title="KURDISTAN",WARR TV
-https://ca-rt.onetv.app/Waar/index-0.m3u8
-#EXTINF:0 CUID="8550" tvg-name="KALAPUR" tvg-logo="https://i.postimg.cc/kqpWmBkS/kalpr.png" group-title="KURDISTAN",KALAPUR
-https://ssh101stream.ssh101.com/akamaissh101/ssh101/kalapurtv/playlist.m3u8
-#EXTINF:0 CUID="8551" tvg-name="IMK HD" tvg-logo="https://i.postimg.cc/JRsFBRdb/IMK.png" group-title="KURDISTAN",IMK HD
-http://imkhd.ddns.net:1935/live/imkhd/HawezHD.m3u8
-#EXTINF:0 CUID="8553" tvg-name="Speda Drama" tvg-logo="https://i.postimg.cc/XnPv6nwr/spda-drama.png" group-title="KURDISTAN",Speda Drama
-http://blue4k.net:8880//884647623798/WaxzPSSzyY/567108
-#EXTINF:0 CUID="8554" tvg-name="ZEVER" tvg-logo="https://i.postimg.cc/Td0jMV4W/ZEVER.png" group-title="KURDISTAN",ZEVER
-http://zavartv.badinan.xyz:1935/live/ZAVAR-TV/playlist.m3u8
-#EXTINF:0 CUID="8555" tvg-name="Dunya Hd" tvg-logo="https://i.postimg.cc/HYBpLdHr/6F234CA9-2135-40DF-81A6-B6D3531753CE.png?dl=1" group-title="KURDISTAN",Dunya Hd
-https://live20.bozztv.com/giatv/giatv-DniaTV/DniaTV/playlist.m3u8
-#EXTINF:0 CUID="8556" tvg-name="HALABJA" tvg-logo="https://i.postimg.cc/ChRybCtn/halabja.png" group-title="KURDISTAN",HALABJA
-http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
-#EXTINF:0 CUID="8557" tvg-name="FarmodaTV" tvg-logo="https://i.postimg.cc/JrFHTwLq/farmuda.png" group-title="KURDISTAN",FarmodaTV
-http://avrstream.com:1935/live/FarmodaTV/HawezHD.m3u8
-#EXTINF:0 CUID="8558" tvg-name="tvkurdi" group-title="KURDISTAN",tvkurdi
-https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvkurdi/chunks.m3u8
-#EXTINF:0 CUID="8559" tvg-name="Minara TV" tvg-logo="https://i.postimg.cc/Qhn3kMt8/minara-1.png" group-title="KURDISTAN",Minara TV
-http://baskhd.ddns.net:40/live/MihrabTV/playlist.m3u8
-#EXTINF:0 CUID="8560" tvg-name="SHAISTA" tvg-logo="https://i.postimg.cc/gd8T2Chz/shaista.png" group-title="KURDISTAN",SHAISTA
-http://avrstream.com:1935/live/ShaistaHD/playlist.m3u8
-#EXTINF:0 CUID="8561" tvg-name="EUROKURD" tvg-logo="https://i.postimg.cc/08Vjd4K2/EKURD.png" group-title="KURDISTAN",EUROKURD
-http://baskhd.ddns.net:40/live/Eurokurd/index.m3u8
-#EXTINF:0 CUID="8562" tvg-name="PAYAM TV" tvg-logo="https://i.postimg.cc/tC3M34tL/Pics-Art-25-08-01-14-49-15-229.png" group-title="KURDISTAN",PAYAM TV
-https://media2.streambrothers.com:1936/8218/8218/kurdtv1.m3u8
-#EXTINF:0 CUID="8563" tvg-name="AFRIN TV FHD" tvg-logo="https://i.postimg.cc/mTrjSq4N/baxcha.png" group-title="KURDISTAN",AFRIN TV FHD
-http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:0 CUID="8564" tvg-name="AFRIN باخچە" tvg-logo="https://i.postimg.cc/yVGD4WJN/BAXCHA.png" group-title="KURDISTAN",AFRIN باخچە
-http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:0 CUID="8565" tvg-name="AFRIN KIDS" tvg-logo="https://i.postimg.cc/2zyx7bRj/AKID.png" group-title="KURDISTAN",AFRIN KIDS
-http://afarintv2.flashmediacast.com:1935/afarinTV/d1/livestream/HawezHD.m3u8
-#EXTINF:0 CUID="8566" tvg-name="LAWAN HD" tvg-logo="https://i.postimg.cc/ry650tZB/lawan-1.png" group-title="KURDISTAN",LAWAN HD
-http://136.243.155.55:8088/Lawanhd/index.m3u8
-#EXTINF:0 CUID="8569" tvg-name="JOJO MAMA" tvg-logo="https://i.postimg.cc/jtz9rcPP/jojo-mama.png" group-title="KURDISTAN",JOJO MAMA
-http://185.189.225.150:85/BabyTV/index.m3u8
-#EXTINF:0 CUID="8570" tvg-name="BAHA ENTERTAINMENT" tvg-logo="https://i.postimg.cc/Sqdk22x2/baha.png" group-title="KURDISTAN",BAHA ENTERTAINMENT
-http://baskhd.ddns.net:40/live/baskhd/yusfstore.m3u8
-#EXTINF:0 CUID="8571" tvg-name="SHNA HD" tvg-logo="https://i.postimg.cc/5xMj7y1t/shna.png" group-title="KURDISTAN",SHNA HD
-http://shnatv.ddns.net:1935/live/shnatv/playlist.m3u8
-#EXTINF:0 CUID="8572" tvg-name="SOZ QURAN" tvg-logo="https://i.postimg.cc/xfDMt1tB/SOZ.png" group-title="KURDISTAN",SOZ QURAN
-http://live20.bozztv.com/giatv/giatv-sozquran/sozquran/chunks.m3u8
-#EXTINF:0 CUID="8573" tvg-name="SOZ QURAN 2" tvg-logo="https://i.postimg.cc/xfDMt1tB/SOZ.png" group-title="KURDISTAN",SOZ QURAN 2
-https://live20.bozztv.com/giatv/giatv-sozetvq/sozetvq/chunks.m3u8
-#EXTINF:0 CUID="8574" tvg-name="sozetv" tvg-logo="https://i.postimg.cc/xfDMt1tB/SOZ.png" group-title="KURDISTAN",sozetv
-https://live20.bozztv.com/giatv/giatv-sozetv/sozetv/chunks.m3u8
-#EXTINF:0 CUID="8575" tvg-name="AZADI TV" tvg-logo="https://i.postimg.cc/gG27BZSF/AZADI.png" group-title="KURDISTAN",AZADI TV
-https://media.streambrothers.com:19360/8116/8116.m3u8
-#EXTINF:0 CUID="8576" tvg-name="NOOR" tvg-logo="https://i.postimg.cc/gpf0Zh1z/NOOR.png" group-title="KURDISTAN",NOOR
-http://136.243.155.55:8088/Noor4k/index.m3u8
-#EXTINF:0 CUID="8577" tvg-name="SADA" tvg-logo="https://i.postimg.cc/Mxs6dwKG/SADA.png" group-title="KURDISTAN",SADA
-http://sada-hd.ddns.net:40/live/sadatv/HawezHD.m3u8
-#EXTINF:0 CUID="8578" tvg-name="LIKE MOVIES HD" tvg-logo="https://i.postimg.cc/L4N2GGFG/Pics-Art-02-11-02-22-19.png" group-title="KURDISTAN",LIKE MOVIES HD
-https://live20.bozztv.com/giatv/giatv-likemovies+/likemovies+/chunks.m3u8
-#EXTINF:0 CUID="8582" tvg-name="infinity-tv" tvg-logo="https://i.postimg.cc/CYh5Hjwq/infinity.png" group-title="KURDISTAN",infinity-tv
-https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8
-#EXTINF:0 CUID="8583" tvg-name="NAT GEO WILD" tvg-logo="https://i.postimg.cc/8CJtSyGQ/pngwing-com-2.png" group-title="KURDISTAN",NAT GEO WILD
-http://185.189.225.150:85/natgeowild/index.m3u8
-#EXTINF:0 CUID="8587" tvg-name="HORMIZAIR" tvg-logo="https://i.postimg.cc/bqB96HNL/HORNZ.png" group-title="KURDISTAN",HORMIZAIR
-http://avrstream.com:1935/live/HormzyarHD/playlist.m3u8
-#EXTINF:0 CUID="8588" tvg-name="rasoulallahtv" tvg-logo="https://i.postimg.cc/pxVcfSY2/HORMZAR.png" group-title="KURDISTAN",rasoulallahtv
-http://avrstream.com:1935/live/rasoulallahtv/playlist.m3u8
-#EXTINF:0 CUID="8589" tvg-name="SHAR TV" tvg-logo="https://i.postimg.cc/nxR9J5Ph/SHAR.png" group-title="KURDISTAN",SHAR TV
-http://avrstream.com:1935/live/SHARTV/playlist.m3u8
-#EXTINF:0 CUID="8591" tvg-name="ALA" tvg-logo="https://i.postimg.cc/54qVhXT2/ALA.png" group-title="KURDISTAN",ALA
-http://avrstream.com:1935/live/ala-hd/playlist.m3u8
-#EXTINF:0 CUID="8592" tvg-name="HALABJA  TV" tvg-logo="https://i.postimg.cc/ChRybCtn/halabja.png" group-title="KURDISTAN",HALABJA  TV
-http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
-#EXTINF:0 CUID="8593" tvg-name="Like Movie" tvg-logo="https://i.postimg.cc/MWVPK20S/like.png" group-title="KURDISTAN",Like Movie
-https://live20.bozztv.com/giatv/giatv-likemovies+/likemovies+/chunks.m3u8
-#EXTINF:0 CUID="8594" tvg-name="MMN SHOW" tvg-logo="https://i.postimg.cc/k9dpmV2J/MMNSHOW.png" group-title="KURDISTAN",MMN SHOW
-http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8
-#EXTINF:0 CUID="8595" tvg-name="MMN NEWS" tvg-logo="https://i.postimg.cc/055qJj70/news.png" group-title="KURDISTAN",MMN NEWS
-http://mmn.mypsx.net:1935/live/mmnhdnews/playlist.m3u8
-#EXTINF:0 CUID="8596" tvg-name="MMN MOVIES" tvg-logo="https://i.postimg.cc/7x19m9wp/MMNM.png" group-title="KURDISTAN",MMN MOVIES
-http://mmn.mypsx.net:1935/live/mmnhdmovies/playlist.m3u8
-#EXTINF:0 CUID="8597" tvg-name="MMN CLIP" tvg-logo="https://i.postimg.cc/by0Sfk4T/clip.png" group-title="KURDISTAN",MMN CLIP
-http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8
-#EXTINF:0 CUID="8598" tvg-name="MMN ACTION" tvg-logo="https://i.postimg.cc/1myj1tH7/MMNACT.png" group-title="KURDISTAN",MMN ACTION
-http://mmn.mypsx.net:1935/live/mmnhdaction/playlist.m3u8
-#EXTINF:0 CUID="8599" tvg-name="MMN KIDS" tvg-logo="https://i.postimg.cc/GdS0dL0X/mmnkid.png" group-title="KURDISTAN",MMN KIDS
-http://mmn.mypsx.net:1935/live/mmnhdkids/playlist.m3u8
-#EXTINF:0 CUID="8600" tvg-name="MMN QURAN" tvg-logo="https://i.postimg.cc/08wJZLfh/quran.png" group-title="KURDISTAN",MMN QURAN
-http://mmn.mypsx.net:1935/live/mmnhdquran/playlist.m3u8
-#EXTINF:0 CUID="8602" tvg-name="animalbox" tvg-logo="https://i.postimg.cc/PqqP92dr/0615623a-95a4-41cb-b757-12ac88a49764.png" group-title="KURDISTAN",animalbox
-http://avrstream.com:1935/live/animalbox/playlist.m3u8
-#EXTINF:0 CUID="8603" tvg-name="BARIN MOVIES" tvg-logo="https://i.postimg.cc/gzZc6gR6/Barinm.png" group-title="KURDISTAN",BARIN MOVIES
-http://baskhd.ddns.net:40/live//barinmovieSHD/mono.m3u8
-#EXTINF:0 CUID="8604" tvg-name="Barin family HD" tvg-logo="https://i.postimg.cc/byWG7G01/BARINF.png" group-title="KURDISTAN",Barin family HD
-http://baskhd.ddns.net:40/live/BarinfamilyHD/HawezHD.m3u8
-#EXTINF:0 CUID="8605" tvg-name="Bnar Movies HD" tvg-logo="https://i.postimg.cc/1yGh2Bc1/bnarmov.png" group-title="KURDISTAN",Bnar Movies HD
-http://baskhd.ddns.net:40/live//bnarmovies/.bnartvhdsestmok.m3u8
-#EXTINF:0 CUID="8606" tvg-name="Bnar HD" tvg-logo="https://i.postimg.cc/FrDpZwMT/BNAR.jpg" group-title="KURDISTAN",Bnar HD
-http://baskhd.ddns.net:40/live/bnar4k/mono.m3u8
-#EXTINF:0 CUID="8607" tvg-name="AVAR TV" tvg-logo="https://i.postimg.cc/PHF0gvx8/AVAR.png" group-title="KURDISTAN",AVAR TV
-http://avrstream.com:1935/live/AvarTv/playlist.m3u8
-#EXTINF:0 CUID="8608" tvg-name="NEXT TV" tvg-logo="https://i.postimg.cc/Pq9pCfJk/4989-FD6-C-D31-F-45-F2-AF55-FCAB88896-B19.png" group-title="KURDISTAN",NEXT TV
-http://next.badinan.xyz:1935/nexttv/FHD/playlist.m3u8
-#EXTINF:0 CUID="8609" tvg-name="KANALI 21" tvg-logo="https://i.postimg.cc/sDjky5CZ/photo-2024-12-16-06-33-32.jpg" group-title="KURDISTAN",KANALI 21
-http://k21hd.mypsx.net:40/live/KANALI/playlist.m3u8
-#EXTINF:0 CUID="8610" tvg-name="Wala tv" tvg-logo="https://i.postimg.cc/KZ9gmYdR/walla.png" group-title="KURDISTAN",Wala tv
-https://live20.bozztv.com/giatv/giatv-halabja88walla/halabja88walla/chunks.m3u8
-#EXTINF:0 CUID="8612" tvg-name="Arifan DOC" tvg-logo="https://i.postimg.cc/fy795N2c/61036-AD6-DF14-45-C2-833-B-59628-C937591.png" group-title="KURDISTAN",Arifan DOC
-https://v.redd.it/5eynmp69gj6f1/HLSPlaylist.m3u8
-#EXTINF:0 CUID="8613" tvg-name="Darwaza Tv" tvg-logo="https://i.postimg.cc/wxCQ4T6J/images.png" group-title="KURDISTAN",Darwaza Tv
-https://v.redd.it/5eynmp69gj6f1/HLSPlaylist.m3u8
-#EXTINF:0 CUID="8614" tvg-name="KORAJARTV" group-title="KURDISTAN",KORAJARTV
-http://avrstream.com:1935/live/KORAJARTV/playlist.m3u8
-#EXTINF:0 CUID="8615" tvg-name="DENGE ZELAL TV" tvg-logo="https://play-lh.googleusercontent.com/jbAHyIv4cEzChzXHBEFcYZ-Zt9APytMoAslTKysNz-I_fVz43VOADziX_nrUbyY7Q_o" group-title="KURDISTAN",DENGE ZELAL TV
-https://cdn-dengezelaltv.yayin.com.tr/dengezelaltv/dengezelaltv/playlist.m3u8
-#EXTINF:0 CUID="8623" tvg-name="AVAR TV" tvg-logo="https://i.postimg.cc/gGpP3sFT/AVAR.png" group-title="KURDISTAN",AVAR TV
-http://avrstream.com:1935/live/AvarTv/playlist.m3u8
-#EXTINF:0 CUID="8627" tvg-name="DUHOK TV" tvg-logo="https://i.postimg.cc/vYtrJ7t3/duhok.png" group-title="KURDISTAN",DUHOK TV
-https://derste247liveint.akamaized.net/hls/live/662735/daserste_int/master.m3u8
-#EXTINF:0 CUID="8629" tvg-name="EURO-KURD" tvg-logo="https://i.postimg.cc/HdkG8JGk/KK.png" group-title="KURDISTAN",EURO-KURD
-http://baskhd.ddns.net:40/live/Eurokurd/index.m3u8
-#EXTINF:0 CUID="8631" tvg-name="JIN TV" tvg-logo="https://i.postimg.cc/sVrvx0Gg/JIN.png" group-title="KURDISTAN",JIN TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTINF:0 CUID="8632" tvg-name="KORAJAR TV" group-title="KURDISTAN",KORAJAR TV
-http://avrstream.com:1935/live/KORAJARTV/playlist.m3u8
-#EXTINF:0 CUID="8636" tvg-name="KIDCO" tvg-logo="https://i.postimg.cc/37q1knCP/KIDCO.png" group-title="KURDISTAN",KIDCO
-http://avrstream.com:1935/live/kidcohd/playlist.m3u8
-#EXTINF:0 CUID="8646" tvg-name="TRT KURDI" tvg-logo="https://i.postimg.cc/Skh5bzhg/TRT.png" group-title="KURDISTAN",TRT KURDI
-https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
-#EXTINF:0 CUID="8648" tvg-name="ZAROK TV" tvg-logo="https://i.postimg.cc/J8x0qQhq/ZARO.png" group-title="KURDISTAN",ZAROK TV
-https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
-
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDMAX HD KURMANJI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588491&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDMAX HD SORANI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588490&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDMAX SHOW HD SORANI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588488&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDSHOW HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588485&extension=ts
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=260574&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] AZHIN TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=682184&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] AFARIN TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=673660&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NRT2 SORANI HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588446&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NRT 3 KIDS HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588448&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NRT 4 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588447&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] K24 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588518&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURD CHANNEL HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=800653&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] RUDAW TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588430&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] RENG HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588437&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] RENG DOCUMENT HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588438&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ZED TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588405&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA BABY HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588395&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA DOCUMENTARY
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588394&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA FAMILY HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588393&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA MOVIES HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588392&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA SHOW HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588390&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASTERA SPORT HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588389&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] VAN 1 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602679&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] VAN 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602678&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] VAN 3 FHD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602677&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] K4U MUSIC HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588517&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KIRKUK TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588515&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KRD CARTOON 2 HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588507&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KRD WILD LIFE HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588501&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURD SHOW HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588496&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDCINEMA ACTION HD2
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588494&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] KURDISTAN TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588492&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] LIFE TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588481&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] LIVEDREAM HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588479&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MED MUSIC TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588478&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MEDYA HABER
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588477&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MINARA TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588476&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MMN CLASSIC MUSICAL HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588475&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MMN CLIP HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588474&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MMN KIDS HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588471&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MMN MOVIES HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588470&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] MMN QURAN HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588469&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NET TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588463&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NEVER
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588461&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] NEWMAX COMEDY HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588458&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] RASAN HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588439&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ROJAVA
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588434&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] RONAHI TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588431&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] SAHAR TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588428&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] SAUDI SUNNAH
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588426&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] SHAKROK TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588423&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] STERK TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588415&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] STERK TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588414&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] TRT KURDI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588412&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] U TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588411&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] WAAR TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588409&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ZAROK SORANI
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588407&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ZAROK TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588406&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ZHYAR
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588403&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] AFARIN KIDS HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588401&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] AMOZHGARY TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588399&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ARYEN TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588397&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] ASMAN TV HD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588396&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] BMC
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588378&extension=ts
+#EXTINF:-1 group-title="[KU] KURDISTAN",[KU] CIRA TV
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588376&extension=ts
 
 
 
@@ -379,10 +287,8 @@ http://appluxera.com/live/94748049499/625256262633/358239.ts
 
 #EXTINF:-1 group-title="SPORT ARABIC",AR | THMANAYH 1 HD
 http://4kpro2.com/play/live.php?mac=00:1A:79:70:9D:14&stream=381478&extension=ts
-
 #EXTINF:-1 group-title="SPORT ARABIC",AR | THMANAYH 2 HD
 http://4kpro2.com/play/live.php?mac=00:1A:79:70:9D:14&stream=381477&extension=ts
-
 #EXTINF:-1 group-title="SPORT ARABIC",AR | THMANAYH 3 HD
 http://4kpro2.com/play/live.php?mac=00:1A:79:70:9D:14&stream=381476&extension=ts
 #EXTINF:-1 group-title="SPORT ARABIC",AD | YAS TV EXTRA
@@ -491,35 +397,137 @@ http://4kpro2.com/play/live.php?mac=00:1A:79:70:9D:14&stream=212450&extension=ts
 
 
 
-#EXTM3U
-#EXTINF:-1,BEIN MAX 1 FHD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085199&extension=ts
-#EXTINF:-1,BEIN MAX 1 HD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085193&extension=ts
-#EXTINF:-1,BEIN MAX 1 HEVC
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085205&extension=ts
-#EXTINF:-1,BEIN MAX 1 SD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085187&extension=ts
-#EXTINF:-1,BEIN MAX 2 FHD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085198&extension=ts
-#EXTINF:-1,BEIN MAX 2 HD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085192&extension=ts
-#EXTINF:-1,BEIN MAX 2 HEVC
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085204&extension=ts
-#EXTINF:-1,BEIN MAX 2 SD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085186&extension=ts
-#EXTINF:-1,BEIN MAX 3 FHD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085197&extension=ts
-#EXTINF:-1,BEIN MAX 3 HD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085191&extension=ts
-#EXTINF:-1,BEIN MAX 3 HEVC
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085203&extension=ts
-#EXTINF:-1,BEIN MAX 3 SD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085185&extension=ts
-#EXTINF:-1,BEIN MAX 4 FHD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085196&extension=ts
-#EXTINF:-1,BEIN MAX 4 HD
-http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085190&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178455&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178454&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178453&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178452&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178451&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178450&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178449&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178448&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178447&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178446&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178445&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178444&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178443&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178442&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ENGLISH ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178441&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ENGLISH ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178440&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 FRANCE ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178439&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 FRANCE ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178438&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 FRANCE ᴴᴰ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178437&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178435&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178434&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178433&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178432&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178431&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178430&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178429&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178428&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178427&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178426&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178425&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178424&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178423&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178422&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ENGLISH SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178421&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ENGLISH SD
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178420&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178418&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178417&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178416&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178415&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178414&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178413&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178412&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178411&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178410&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178409&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178408&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178407&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178406&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA LQ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178405&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178403&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178402&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178401&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 4 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178400&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 5 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178399&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 6 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178398&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 7 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178397&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 8 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178396&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 9 ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178395&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 XTRA ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178394&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 XTRA ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178393&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 3 XTRA ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178392&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 1 ENGLISH ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178391&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS 2 ENGLISH ʰᵉᵛᶜ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178390&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS NEWS ᴿᴬᵂ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178388&extension=ts
+#EXTINF:-1 group-title="[AR] BEIN SPORTS",8K - BEIN SPORTS GLOBAL ᴿᴬᵂ
+http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=1178387&extension=ts
+
 
 
 
@@ -539,144 +547,7 @@ http://line.umetop.pro:80/play/live.php?mac=00:1A:79:4F:6B:22&stream=2085190&ext
 
 
 
-#EXTM3U
 
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461659&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461666&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461667&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461671&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461660&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461665&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461668&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461672&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461661&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461664&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461669&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465793&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461662&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461663&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461670&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=461674&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466111&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466110&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466109&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466112&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466115&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 4K
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466114&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466113&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466116&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",-• ✬● AR | BEIN SPORTS MAX BKP | AR ●✬•-
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465987&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 1
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466128&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 1 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466129&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 1 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466127&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 2
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466125&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 2 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466126&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 2 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466124&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 3
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466122&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 3 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466123&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 3 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466121&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 4
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466119&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 4 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466120&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | BEIN SPORTS MAX 4 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=466118&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465985&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465984&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465983&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465982&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465981&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465980&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465979&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465978&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465977&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465976&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465975&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 3 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465974&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465973&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465972&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465971&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 4 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465970&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465969&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465968&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465967&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 5 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465966&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 FHD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465965&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 FHD HEVC
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465964&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 HD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465963&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 6 SD
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465962&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 FHD [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465961&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 HEVC [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465960&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 HD [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465959&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 1 [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465958&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 FHD [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465957&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 HEVC [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465956&extension=ts
-#EXTINF:-1 group-title="ⓣⓥ ║  BEIN SPORTS MAX",AR | beIN SPORTS MAX 2 HD [F]
-http://4kpro2.com/play/live.php?mac=00:1A:79:FB:74:61&stream=465955&extension=ts
 
 
 
