@@ -6,144 +6,156 @@ https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:0 CUID="8511" tvg-name="NRT HD" tvg-logo="https://i.postimg.cc/yVVqtpnh/NRT.png" group-title="KURDISTAN",NRT HD
 http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588449&extension=ts
 #EXTINF:0 CUID="8516" tvg-name="K24 FHD" tvg-logo="https://i.postimg.cc/HnMqM0BM/Pics-Art-25-08-01-14-37-22-115.png" group-title="KURDISTAN",K24 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=638743&extension=ts
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1666438&extension=ts
 #EXTINF:0 CUID="8519" tvg-name="KURDSAT NEWS" tvg-logo="https://i.postimg.cc/Qs6v4tt4/kurdstan.png" group-title="KURDISTAN",KURDSAT NEWS
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
 #EXTINF:0 CUID="8521" tvg-name="GALI KURDISTAN" tvg-logo="https://i.postimg.cc/SmhvBS3N/GK.png" group-title="KURDISTAN",GALI KURDISTAN
-http://zerotv.eu:8080/play/live.php?mac=00:1A:79:14:E9:ED&stream=802182&extension=ts
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1666445&extension=ts
 #EXTINF:0 CUID="8510" tvg-name="AVA TV HD" tvg-logo="https://i.postimg.cc/GbX6v0gL/ava-1.png" group-title="KURDISTAN",AVA TV HD
 http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8
 #EXTINF:0 CUID="8518" tvg-name="KURDSAT" tvg-logo="https://i.postimg.cc/wgWn2wWv/kurdsat-1.png" group-title="KURDISTAN",KURDSAT
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 group-title="KURDISTAN",KURDMAX HD KURMANJI
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588491&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURDMAX HD SORANI
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588490&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURDMAX SHOW HD SORANI
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588488&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURDSHOW HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588485&extension=ts
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=260574&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",AZHIN TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=682184&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",AFARIN TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=673660&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NRT2 SORANI HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588446&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NRT 3 KIDS HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588448&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NRT 4 HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588447&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",K24 HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588518&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURD CHANNEL HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=800653&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",RUDAW TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588430&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",RENG HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588437&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",RENG DOCUMENT HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588438&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ZED TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588405&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA BABY HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588395&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA DOCUMENTARY
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588394&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA FAMILY HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588393&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA MOVIES HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588392&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA SHOW HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588390&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASTERA SPORT HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588389&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",VAN 1 HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602679&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",VAN 2 HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602678&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",VAN 3 FHD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=602677&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",K4U MUSIC HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588517&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KIRKUK TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588515&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KRD CARTOON 2 HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588507&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KRD WILD LIFE HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588501&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURD SHOW HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588496&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURDCINEMA ACTION HD2
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588494&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",KURDISTAN TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588492&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",LIFE TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588481&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",LIVEDREAM HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588479&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MED MUSIC TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588478&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MEDYA HABER
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588477&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MINARA TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588476&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MMN CLASSIC MUSICAL HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588475&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MMN CLIP HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588474&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MMN KIDS HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588471&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MMN MOVIES HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588470&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",MMN QURAN HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588469&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NET TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588463&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NEVER
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588461&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",NEWMAX COMEDY HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588458&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",RASAN HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588439&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ROJAVA
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588434&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",RONAHI TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588431&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",SAHAR TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588428&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",SAUDI SUNNAH
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588426&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",SHAKROK TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588423&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",STERK TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588415&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",STERK TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588414&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",TRT KURDI
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588412&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",U TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588411&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",WAAR TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588409&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ZAROK SORANI
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588407&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ZAROK TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588406&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ZHYAR
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588403&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",AFARIN KIDS HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588401&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",AMOZHGARY TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588399&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ARYEN TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588397&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",ASMAN TV HD
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588396&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",BMC
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588378&extension=ts
-#EXTINF:-1 group-title="KURDISTAN",CIRA TV
-http://line.liononono.com:80/play/live.php?mac=00:1A:79:16:4D:30&stream=588376&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",FAMILY RAPARIN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667682&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",4 KURD TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667723&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",4 PLUS+ TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667683&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ZED HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667684&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ZED+ HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667685&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",NIGA MOVIES HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667775&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",NIGA FAMILY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667686&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",NIGA KIDS HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667745&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG SPORT FHD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667739&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG SPORT HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667728&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG FAMILY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667687&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG KIDS HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667744&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG DOCUMENTARY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667718&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RENG MUSIC HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667722&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",NEWLINE 1 HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667688&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",NEWLINE 2 HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667689&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA MOVIES HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667773&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA SHOW HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667774&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA FAMILY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667690&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA DOCUMENTARY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667716&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA CULTURE HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667717&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASTERA BABY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667743&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",RASAN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667691&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BMC HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667692&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",KHAK HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667693&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DASINYA HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667800&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DASINYA SPORT FHD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667735&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DASINYA SPORT HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667803&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DASINYA KIDS HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667801&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DASINYA MUSIC HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667802&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",AFARIN BAXCHA HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667742&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",AFARIN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667741&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ALA TV HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667795&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASHTI FAMILY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667786&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASHTI QURAN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667787&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASMAN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667772&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASO Sport fhd
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667733&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ASO SPORT HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667730&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ATV 2
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667778&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ATV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667788&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",AVA Sport fhd
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667734&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",AVA SPORT HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667726&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",AZADI HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667797&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BABOLLY HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667798&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BANGXWAZEN BADINAN
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667706&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BARIN FHD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667703&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BARIN MOVIES FHD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667785&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BARIN QURAN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667783&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BASK+ HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667754&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BASK HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667753&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BINAR HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667796&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BNAR HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667711&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",BNAR MOVIES HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667782&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",CIHAN TV HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667799&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DANGI QURAN
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667705&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DELAL HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667804&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DERIN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667715&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DERWAZA HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667805&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DERWAZA MUSIC HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667806&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DEVER HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667807&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DIMEN HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667808&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DUHOK SPORT FHD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667695&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DUHOK SPORT HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667696&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DUHOK TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667694&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",DUNYA TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667760&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",EMAN TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667759&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",ESTA HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667700&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",EURO KURD TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667704&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",EVIN TV
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667747&extension=ts
+#EXTINF:-1 group-title=" KURDISTAN",FAMILY BOX INFO HD
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667677&extension=ts
+
 
 
 
@@ -235,15 +247,7 @@ http://zerotv.eu:8080/play/live.php?mac=00:1A:79:14:E9:ED&stream=802189&extensio
 #EXTINF:-1 group-title="Kurdistan Sport",KU: Gewher Sport
 https://live5.karwan.tv:444/gewher-sport/tracks-v1a1/mono.m3u8?token=30479d70995ba3c163c523a3bb06643fe30e3ca7-3a511757378ac84686ca83afd21d65f9-1782216636-1782195036
 #EXTINF:-1 group-title="Kurdistan Sport",KU: Ava Sport
-http://appluxera.com/live/94748049499/625256262633/358221.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: See Sport 1
-http://appluxera.com/live/94748049499/625256262633/358222.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: See Sport 2
-http://appluxera.com/live/94748049499/625256262633/358223.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: See Sport 3
-http://appluxera.com/live/94748049499/625256262633/358224.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: Aro Sport
-http://appluxera.com/live/94748049499/625256262633/358225.ts
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667730&extension=ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: Duhok Sport
 http://appluxera.com/live/94748049499/625256262633/358226.ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: 4 Sport
@@ -253,25 +257,16 @@ http://line.liondnscloud.ru:80/live/432e3712/8eef54e6/588389.ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: LD Sport
 http://line.liondnscloud.ru:80/live/432e3712/8eef54e6/602679.ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: Dasinya Sport
-http://line.liondnscloud.ru:80/live/432e3712/8eef54e6/588371.ts
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667803&extension=ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: MTV Sport
 http://appluxera.com/live/94748049499/625256262633/358231.ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU:Aso Sport
-http://appluxera.com/live/94748049499/625256262633/358232.ts
+http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1667730&extension=ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: Newline Sport
 http://appluxera.com/live/94748049499/625256262633/358233.ts
 #EXTINF:-1 group-title="Kurdistan Sport",KU: MMN SPORT
 http://neosfpoo.top:8080/live/651780421753/48f91cd554ce/55959.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: NUBAR SPORT
-http://appluxera.com/live/94748049499/625256262633/358235.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: SIMA SPORT
-http://appluxera.com/live/94748049499/625256262633/358236.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: Zaxo Sport
-http://appluxera.com/live/94748049499/625256262633/358237.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: LD SPORT CHEAK
-http://appluxera.com/live/94748049499/625256262633/358238.ts
-#EXTINF:-1 group-title="Kurdistan Sport",KU: Delal Sport
-http://appluxera.com/live/94748049499/625256262633/358239.ts
+
 
 
 
